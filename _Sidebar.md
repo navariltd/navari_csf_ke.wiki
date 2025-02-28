@@ -3,3 +3,7 @@
 **Setup & Configurations**
 
 ### [P9A Card Setup](https://github.com/navariltd/navari_csf_ke/wiki/P9A-Tax-Deduction-Card-Setup)
+
+**Tax Reports**
+
+### [P9A Tax Deduction Card Report]((https://github.com/navariltd/navari_csf_ke/wiki/P9A-Tax-Deduction-Card-Report)
