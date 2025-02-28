@@ -7,3 +7,5 @@
 **Tax Reports**
 
 ### [P9A Tax Deduction Card Report](https://github.com/navariltd/navari_csf_ke/wiki/P9A-Tax-Deduction-Card-Report)
+### [P10A Payroll Tax Report](https://github.com/navariltd/navari_csf_ke/wiki/P10A-Payroll-Tax-Report)
+
