@@ -126,7 +126,7 @@ Configure the report parameters to narrow down the data:
 - **Report Not Accessible**:  
   - Ensure the CSF_KE app is installed and the user has permissions for payroll reports.
 
-For additional help, consult the [CSF_KE Documentation](csf_ke/docs/) or file an issue on [GitHub](https://github.com/navariltd/navari_csf_ke/issues).
+For additional help, consult the [CSF_KE Documentation](https://github.com/navariltd/navari_csf_ke/wiki) or file an issue on [GitHub](https://github.com/navariltd/navari_csf_ke/issues).
 
 ---
 
