@@ -22,29 +22,34 @@ This guide will walk you through what CSF_KE does, how to set it up, and how to 
 ### 1. Payroll Reports for Kenya
 We’ve got your back when it comes to paying your team and keeping the government happy. These reports make sure you’ve got all the paperwork you need.
 
-- **P9A Tax Deduction Card Setup** *[Learn how](csf_ke/docs/features/P9A_tax_deduction_card_setup.md)*  
+- **P9A Tax Deduction Card Setup** *[Learn how](https://github.com/navariltd/navari_csf_ke/wiki/P9A-Tax-Deduction-Card-Setup)*  
   Set up your payroll so taxes are calculated just right.  
-- **P9A Tax Deduction Card Report** *[See it](csf_ke/docs/reports/kenya_p9_tax_report.md)*  
+- **P9A Tax Deduction Card Report** *[See it](https://github.com/navariltd/navari_csf_ke/wiki/P9A-Tax-Deduction-Card-Report)*  
   A yearly summary of employee taxes (PAYE) for tax filing—super simple!  
-- **P10 Tax Report** *[See it](csf_ke/docs/reports/kenya_p10_tax_report.md)*  
-  Your monthly tax report for the Kenya Revenue Authority (KRA).  
+- **P10 Tax Report** *[See it](https://github.com/navariltd/navari_csf_ke/wiki/P10A-Tax-Report)*  
+  Your monthly tax report for the Kenya Revenue Authority (KRA).
+  - **Employee Salary Register Report** *[See it](https://github.com/navariltd/navari_csf_ke/wiki/Employee-Salary-Register)*
+  A simple summary of gross pay for each employee, perfect for high-level oversight.
+- **Salary Register Summary Report** *[See it](https://github.com/navariltd/navari_csf_ke/wiki/Salary-Register-Summary-With-Montly-Comparison)*
+  A detailed look at how salary slips differ between the current month and the previous month.
+- **NHIF Report**
+  Shows what you’re paying to the National Hospital Insurance Fund for health coverage.  
 - **NSSF Report**  
   Keeps track of National Social Security Fund contributions for your team.  
-- **NHIF Report**  
-  Shows what you’re paying to the National Hospital Insurance Fund for health coverage.  
 - **HELB Report**  
   Tracks deductions for Higher Education Loans Board repayments.  
-- **Bank Payroll Advice Report**  
-  Creates a file to send salaries straight to the bank—no hassle!  
 - **Payroll Register Report**  
   A detailed list of all payroll details for your records or audits.
+- **Bank Payroll Advice Report**  
+  Creates a file to send salaries straight to the bank—no hassle!  
+
 
 ### 2. Tax Reports Made Easy
 Taxes don’t have to be a headache. These reports help you sort out sales and purchases for KRA.
 
-- **Sales Tax Report** *[Check it out](csf_ke/docs/reports/kenya_sales_tax_report.md)*  
+- **Kenya Sales Tax Report** *[Check it out](https://github.com/navariltd/navari_csf_ke/wiki/Kenya-Sales-Tax-Report)*  
   Shows VAT and taxes from your sales in one neat summary.  
-- **Purchase Tax Report** *[Check it out](csf_ke/docs/reports/kenya_purchase_tax_report.md)*  
+- **Kenya Purchase Tax Report** *[Check it out](https://github.com/navariltd/navari_csf_ke/wiki/Kenya-Purchase-Tax-Report)*  
   Lists VAT and taxes you’ve paid on purchases—perfect for balancing the books.
 
 ### 3. Tax Compliance Tools
@@ -52,16 +57,16 @@ Stay on KRA’s good side with these handy features.
 
 - **Custom ETR Fields in Invoices**  
   Adds special fields to your invoices for Electronic Tax Register (ETR) compliance.  
-- **TIMs HSCode Integration** *[Learn more](csf_ke/docs/features/tims_integration.md)*  
+- **TIMs Integration Support** *[Learn more](https://github.com/navariltd/navari_csf_ke/wiki/TIMs-Integration-Support)*  
   Connects your items to Harmonized System (HS) codes for spot-on tax reporting.  
-- **VAT Withholding** *[Details here](csf_ke/docs/doctypes/vat_withholding.md)*  
+- **VAT Withholding** *[Details here](https://github.com/navariltd/navari_csf_ke/wiki/VAT-Withholding)*  
   Pulls VAT withholding data from KRA’s site into ERPNext—less manual work for you!
 
 #### TIMs Parser Integration
 We team up with [Cecypo](https://docs.cecypo.tech/s/kb/doc/erpnext-O7U5xeE9DN) for TIMs integration. Reach out to them for help setting it up!
 
 ### 4. Extra Goodies
-   - **Selling Item Price Margin** *[Explore it](csf_ke/docs/doctypes/selling_item_price_margin.md)*  
+   - **Selling Item Price Margin** *[Explore it](https://github.com/navariltd/navari_csf_ke/wiki/Selling-Item-Price-Margin)*  
      - **What it does**: Lets you set prices for items you sell by adding a profit margin—like Kes 5 or 10%—based on what you paid.  
      - **Why it’s great**: Makes pricing a breeze and shows how much profit you’ll pocket.  
      - **Custom margins**: Set different margins for different items in the same price list (e.g., 5% for one, 20% for another).  

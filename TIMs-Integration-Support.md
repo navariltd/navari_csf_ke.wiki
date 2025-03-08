@@ -161,3 +161,5 @@ For more help, see the [CSF_KE Documentation](https://github.com/navariltd/navar
 - **Customization**: Developers can tweak fields or filters in CSF_KE—see the [GitHub repository](https://github.com/navariltd/navari_csf_ke).  
 
 ---
+
+⏮️ [Kenya Purchase Tax Report](https://github.com/navariltd/navari_csf_ke/wiki/Kenya-Purchase-Tax-Report) ⏭️ [VAT Withholding](https://github.com/navariltd/navari_csf_ke/wiki/VAT-Withholding)

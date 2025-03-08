@@ -149,3 +149,5 @@ For more help, see the [CSF_KE Documentation](https://github.com/navariltd/navar
 - **Customization**: Developers can tweak tax logic or CSV structure in CSF_KE—see the [GitHub repository](https://github.com/navariltd/navari_csf_ke).  
 
 ---
+
+⏮️ [Kenya Sales Tax Report](https://github.com/navariltd/navari_csf_ke/wiki/Kenya-Sales-Tax-Report) ⏭️ [TIMs Integration Support](https://github.com/navariltd/navari_csf_ke/wiki/TIMs-Integration-Support)

@@ -155,3 +155,5 @@ For more help, check the [CSF_KE Documentation](https://github.com/navariltd/nav
 - **Customization**: Developers can tweak the import logic or Journal Entry rules by editing the CSF_KE app—see the [GitHub repository](https://github.com/navariltd/navari_csf_ke).  
 
 ---
+
+⏮️ [TIMs Integration Support](https://github.com/navariltd/navari_csf_ke/wiki/TIMs-Integration-Support)

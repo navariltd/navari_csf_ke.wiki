@@ -143,4 +143,4 @@ For more help, see the [CSF_KE Documentation](https://github.com/navariltd/navar
 
 ---
 
-⏮️ [Employee Salary Register](https://github.com/navariltd/navari_csf_ke/wiki/Employee-Salary-Register) ⏭️ [Kenya Sales Tax Report](https://github.com/navariltd/navari_csf_ke/wiki/Kenya-Sales-Tax-Report)
+⏮️ [Employee Salary Register](https://github.com/navariltd/navari_csf_ke/wiki/Employee-Salary-Register) ⏭️ [NHIF Report](https://github.com/navariltd/navari_csf_ke/wiki/NHIF-Report)
