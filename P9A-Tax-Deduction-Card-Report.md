@@ -2,150 +2,147 @@
 
 ## Overview
 
-The **P9A Tax Deduction Card Report** is an essential payroll report for businesses operating in Kenya, mandated by the Kenya Revenue Authority (KRA). It provides a detailed summary of an employee’s income, deductions, and tax obligations over a fiscal year, as required for annual tax filing under the Pay As You Earn (PAYE) system. This report retrieves payroll data from salary components, calculates retirement contributions and taxable income, and presents the results in a structured, KRA-compliant table for each employee.
+The **P9A Tax Deduction Card Report** is a vital payroll report for businesses in Kenya, required by the Kenya Revenue Authority (KRA). It summarizes an employee’s income, deductions, and tax obligations for a fiscal year under the Pay As You Earn (PAYE) system, making annual tax filing straightforward. This report pulls data from your payroll records in ERPNext, calculates key figures like retirement contributions and taxable income, and organizes everything into a clear, KRA-compliant format for each employee.
 
-This implementation is designed to streamline tax reporting for Kenyan businesses using ERPNext, ensuring accuracy, compliance, and ease of use. It leverages ERPNext’s payroll infrastructure to automate data collection and computation, reducing manual errors and saving time.
-
----
-
-## Features
-
-### Comprehensive Data
-The report captures all mandatory fields for the P9A Tax Deduction Card, as specified by KRA guidelines, including:
-
-- ✅ **Basic Salary**: The employee’s base pay before allowances or deductions.
-- ✅ **Benefits (Cash and Non-Cash)**: Includes monetary allowances (e.g., transport) and non-monetary benefits (e.g., company car usage).
-- ✅ **Value of Quarters**: Monetary value of employer-provided housing, if applicable.
-- ✅ **Total Gross Pay**: Sum of basic salary, benefits, and quarters value.
-- ✅ **Defined Contribution Retirement Scheme Contributions**:
-  - **E1**: Employee contributions to registered schemes (e.g., NSSF).
-  - **E2**: Employer contributions to the scheme.
-  - **E3**: Total allowable retirement contributions (capped per KRA rules).
-- ✅ **Owner Occupied Interest**: Interest paid on a mortgage for owner-occupied property, deductible up to KRA limits.
-- ✅ **Retirement Contribution and Owner Occupied Interest**: Combined allowable relief for tax computation.
-- ✅ **Chargeable Pay**: Taxable income after applying reliefs and exemptions.
-- ✅ **Tax Charged**: Total tax liability before reliefs.
-- ✅ **Personal Relief**: Statutory relief granted to all employees (e.g., KES 28,800 annually as of 2025).
-- ✅ **Insurance Relief**: Relief for premiums paid on qualifying insurance policies.
-- ✅ **PAYE Tax**: Final tax deducted after applying all reliefs.
-
-### Fiscal Year Filtering
-- Allows users to generate reports for any fiscal year (e.g., 2024, 2025).
-- Ensures historical data retrieval for audits or late filings.
-
-### Company Filtering
-- Supports multi-company setups in ERPNext.
-- Generate reports specific to a selected company, ideal for organizations with multiple legal entities in Kenya.
-
-### Currency Handling
-- Respects the company’s base currency (typically KES for Kenyan businesses).
-- Supports reporting in alternative currencies with automatic conversion based on exchange rates defined in ERPNext.
-- Ensures accurate representation of amounts for international employees or multi-currency payrolls.
-
-### Monthly Breakdown
-- Displays a detailed month-by-month breakdown of earnings, deductions, and taxes for the selected fiscal year.
-- Facilitates verification and auditing by showing how totals are derived.
-
-### ERPNext Integration
-- Seamlessly integrates with ERPNext’s **Payroll Module**.
-- Pulls data directly from **Salary Slips** and **Salary Components**, ensuring consistency with payroll records.
-- Leverages existing configurations (e.g., tax slabs, relief settings) for automated calculations.
+Designed for Kenyan businesses using ERPNext, this tool automates the process, ensuring accuracy and saving you time by reducing manual work.
 
 ---
 
-## Prerequisites
+## What It Offers
 
-Before using the P9A Tax Deduction Card Report, ensure the following:
+### All the Details You Need
+The report includes everything KRA requires for the P9A Tax Deduction Card, such as:  
+- ✅ **Basic Salary**: The employee’s core pay before extras or deductions.  
+- ✅ **Benefits (Cash and Non-Cash)**: Covers allowances (like transport) and perks (like a company car).  
+- ✅ **Value of Quarters**: The value of housing provided by the employer, if applicable.  
+- ✅ **Total Gross Pay**: Adds up salary, benefits, and quarters.  
+- ✅ **Retirement Contributions**:  
+  - **E1**: Employee contributions to schemes like NSSF.  
+  - **E2**: Employer contributions to the same scheme.  
+  - **E3**: Total allowed contributions (capped by KRA rules).  
+- ✅ **Owner Occupied Interest**: Mortgage interest for employee-owned homes, deductible within KRA limits.  
+- ✅ **Retirement and Interest Relief**: Combined relief amount for tax calculations.  
+- ✅ **Chargeable Pay**: Income subject to tax after reliefs.  
+- ✅ **Tax Charged**: Total tax before reliefs.  
+- ✅ **Personal Relief**: Standard relief for all employees (e.g., KES 28,800 per year as of 2025).  
+- ✅ **Insurance Relief**: Relief for qualifying insurance premiums.  
+- ✅ **PAYE Tax**: Final tax deducted after all reliefs.
 
-- **ERPNext Instance**: A working ERPNext setup (v13 or higher recommended) on Frappe Cloud or a self-hosted server.
-- **Frappe HR Installed**: The [Frappe HR app](https://frappecloud.com/marketplace/apps/hrms) must be active to provide payroll functionality.
-- **CSF_KE App**: The [ERPNext Country Specific Functionality for Kenya (CSF_KE)](https://github.com/navariltd/navari_csf_ke) app must be installed to enable this report.
-- **Payroll Data**: Salary Slips must be generated and approved for the relevant fiscal year and employees.
-- **Tax Configuration**: PAYE tax slabs, personal relief, and other statutory settings must be configured in ERPNext’s **Payroll Settings**.
+### Flexible Filtering
+- Pick any fiscal year (e.g., 2024 or 2025) to generate the report.  
+- Access past data easily for audits or late filings.
 
----
+### Company-Specific Reports
+- Works with multi-company setups in ERPNext.  
+- Filter by a specific company—perfect if you manage multiple entities in Kenya.
 
-## How to Use
+### Currency Options
+- Defaults to Kenyan Shillings (KES), but supports other currencies if needed.  
+- Converts amounts automatically using exchange rates set in ERPNext.  
+- Great for international staff or multi-currency payrolls.
 
-Follow these steps to generate and utilize the P9A Tax Deduction Card Report in ERPNext.
+### Month-by-Month View
+- Breaks down earnings, deductions, and taxes for each month of the year.  
+- Makes it easy to check and audit the totals.
 
-### 1. Accessing the Report
-- **Via Kenya Workspace**:  
-  Navigate to the **Kenya Workspace** in ERPNext (available after installing CSF_KE). Locate and click **"P9A Tax Deduction Card Report"** under the payroll or reports section.
-
-   ![image](https://github.com/user-attachments/assets/3a1bd7fc-09ea-40a6-bf57-520edcbef712)
-
-- **Via Awesome Search Bar**:  
-  Type `"P9A Tax Deduction Card Report"` in the Awesome Search Bar at the top of the ERPNext interface and select it from the results.
-- *Tip*: Bookmark the report link for quick access if you generate it frequently.
-
-### 2. Filtering
-Configure the report parameters to narrow down the data:
-- **Fiscal Year (Required)**: Select the fiscal year (e.g., "2024-2025") from the dropdown. This aligns with the Kenyan tax calendar (January–December).
-- **Company (Required)**: Choose the company for which the report is generated. This is critical in multi-company setups.
-- **Employee (Required)**: Select a specific employee by name or ID to generate an individual report.
-- **Currency (Optional)**: Defaults to "KES" (Kenyan Shilling). Specify another currency if needed, and ensure exchange rates are updated in ERPNext under **Accounts > Currency Exchange**.
-- *Note*: All fields must be completed for the report to generate successfully.
-
-   ![image](https://github.com/user-attachments/assets/9d716dd5-762e-49da-83dc-baa54a116163)
-
-
-### 3. Viewing the Report
-- Once filters are applied, click **"Generate"** or **"View Report"** (depending on the interface).
-- The report displays in a tabular format with:
-  - Columns for each month (January–December).
-  - Rows corresponding to P9A fields (e.g., Basic Salary, PAYE Tax).
-  - Annual totals summarizing the year’s data.
-- Export options (e.g., PDF, Excel) are available for submission to KRA or employee records.
-
-  ![P9A Tax Report](https://github.com/user-attachments/assets/2a3e0258-101c-48a8-9846-2b87409e658b)  
-  *Caption: Sample P9A Tax Deduction Card Report output showing monthly and annual data.*
+### Built for ERPNext
+- Ties seamlessly into ERPNext’s **Payroll Module**.  
+- Pulls data from **Salary Slips** and **Salary Components** for consistency.  
+- Uses your existing tax and relief settings for automatic calculations.
 
 ---
 
-## Configuration Tips
+## What You’ll Need
 
-- **Salary Component Mapping**:  
-  Ensure salary components (e.g., Basic Salary, PAYE Tax) are mapped to the correct **P9A Tax Deduction Card Type** in the Salary Component DocType. Refer to the [Salary Component Mapping Guide](https://github.com/navariltd/navari_csf_ke/wiki/P9A-Tax-Deduction-Card-Setup) for details.
-- **Reliefs**:  
-  Verify personal relief and insurance relief amounts in **Payroll Settings** match current statutory limits.
-- **Currency Conversion**:  
-  If reporting in a non-KES currency, maintain up-to-date exchange rates in **Accounts > Currency Exchange**.
+Before generating the report, ensure these are set up:  
+- **ERPNext System**: A working ERPNext instance (version 13 or higher recommended), hosted on Frappe Cloud or your own server.  
+- **Frappe HR App**: The [Frappe HR app](https://frappecloud.com/marketplace/apps/hrms) must be installed for payroll features.  
+- **CSF_KE App**: The [ERPNext Country Specific Functionality for Kenya (CSF_KE)](https://github.com/navariltd/navari_csf_ke) app must be active to enable this report.  
+- **Payroll Records**: Approved Salary Slips for the employees and year you’re reporting on.  
+- **Tax Settings**: PAYE tax rates, personal relief, and other statutory rules configured in **Payroll Settings**.
+
+---
+
+## How to Generate the Report
+
+Here’s how to create and use the P9A Tax Deduction Card Report in ERPNext.
+
+### 1. Find the Report
+- **From the Kenya Workspace**:  
+  After installing CSF_KE, go to the **Kenya Workspace** in ERPNext. Look for **"P9A Tax Deduction Card Report"** under payroll or reports and click it.  
+
+   ![Kenya Workspace](https://github.com/user-attachments/assets/3a1bd7fc-09ea-40a6-bf57-520edcbef712)  
+
+- **Using the Search Bar**:  
+  Type `"P9A Tax Deduction Card Report"` into the Awesome Search Bar at the top and select it.  
+- *Tip*: Save it as a favorite for quick access if you use it often.
+
+### 2. Set Your Filters
+Adjust these options to get the right data:  
+- **Fiscal Year (Required)**: Choose the year (e.g., "2024-2025")—it follows Kenya’s January-to-December tax calendar.  
+- **Company (Required)**: Select the company you’re reporting for, especially useful in multi-company setups.  
+- **Employee (Required)**: Pick the employee by name or ID for an individual report.  
+- **Currency (Optional)**: Defaults to KES; change it if needed and update exchange rates in **Accounts > Currency Exchange**.  
+- *Note*: Fill in all required fields to generate the report.  
+
+   ![Filter Options](https://github.com/user-attachments/assets/9d716dd5-762e-49da-83dc-baa54a116163)  
+
+### 3. View and Export
+- Click **"Generate"** or **"View Report"** after setting filters.  
+- The report appears as a table with:  
+  - Monthly columns (January to December).  
+  - Rows for P9A categories (e.g., Basic Salary, PAYE Tax).  
+  - Yearly totals at the end.  
+- Export it as a PDF or Excel file for KRA submission or employee records.  
+
+   ![P9A Report Sample](https://github.com/user-attachments/assets/2a3e0258-101c-48a8-9846-2b87409e658b)  
+   *Caption: A sample P9A report showing monthly and annual figures.*
+
+---
+
+## Setup Tips
+
+- **Map Salary Components**:  
+  Link your salary components (e.g., Basic Salary, PAYE) to the right **P9A Tax Deduction Card Type** in the Salary Component settings. See the [Salary Component Mapping Guide](https://github.com/navariltd/navari_csf_ke/wiki/P9A-Tax-Deduction-Card-Setup) for help.  
+- **Check Reliefs**:  
+  Ensure personal and insurance relief amounts in **Payroll Settings** match current KRA rules.  
+- **Update Currencies**:  
+  If using a currency other than KES, keep exchange rates current in **Accounts > Currency Exchange**.
 
 ---
 
 ## Troubleshooting
 
-- **Missing Data in Report**:  
-  - Verify Salary Slips exist for the selected employee and fiscal year.
-  - Check that salary components are correctly mapped to P9A fields.
-- **Incorrect Tax Calculations**:  
-  - Recalculate Salary Slips if changes were made after generation.
-- **Currency Errors**:  
-  - Confirm the selected currency has a valid exchange rate for the fiscal year.
-- **Report Not Accessible**:  
-  - Ensure the CSF_KE app is installed and the user has permissions for payroll reports.
+- **No Data Showing?**  
+  - Confirm Salary Slips exist for the employee and year.  
+  - Check if components are mapped to P9A fields correctly.  
+- **Tax Numbers Off?**  
+  - Recalculate Salary Slips if settings changed after they were made.  
+- **Currency Problems?**  
+  - Verify the currency’s exchange rate is set for the year.  
+- **Can’t Access the Report?**  
+  - Ensure CSF_KE is installed and your user has payroll report permissions.  
 
-For additional help, consult the [CSF_KE Documentation](https://github.com/navariltd/navari_csf_ke/wiki) or file an issue on [GitHub](https://github.com/navariltd/navari_csf_ke/issues).
+Need more help? Check the [CSF_KE Documentation](https://github.com/navariltd/navari_csf_ke/wiki) or report issues on [GitHub](https://github.com/navariltd/navari_csf_ke/issues).
 
 ---
 
 ## Best Practices
 
-- **Regular Updates**: Review and update payroll configurations at the start of each fiscal year to comply with KRA changes.
-- **Data Validation**: Cross-check report totals against Salary Slips before submission.
-- **Backup**: Export and store P9A reports as part of your annual tax records.
-- **Employee Communication**: Provide employees with their P9A forms promptly after generation for their tax filing needs.
+- **Stay Current**: Update payroll settings yearly to reflect KRA changes.  
+- **Verify Data**: Match report totals with Salary Slips before submitting.  
+- **Save Copies**: Keep exported P9A reports for your tax records.  
+- **Support Employees**: Share P9A forms with staff promptly for their tax filings.
 
 ---
 
-## Integration Details
+## How It Works With ERPNext
 
-- **Data Sources**: Pulls from:
-  - **Salary Slips**: Monthly payroll records.
-  - **Salary Components**: Configured earnings and deductions.
-  - **Employee Records**: Personal and tax-related details.
-- **Dependencies**: Requires CSF_KE app for Kenya-specific logic and Frappe HR for payroll data.
-- **Customization**: Developers can extend the report by modifying the underlying Python/JS code in the CSF_KE app (see [GitHub repository](https://github.com/navariltd/navari_csf_ke)).
+- **Data Pulled From**:  
+  - **Salary Slips**: Monthly payroll details.  
+  - **Salary Components**: Your earnings and deductions setup.  
+  - **Employee Records**: Personal and tax info.  
+- **Requires**: CSF_KE for Kenya-specific features and Frappe HR for payroll basics.  
+- **Customization**: Developers can tweak the report’s code in the CSF_KE app—see the [GitHub repository](https://github.com/navariltd/navari_csf_ke).
 
 ---
