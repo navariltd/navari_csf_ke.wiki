@@ -28,11 +28,11 @@ We’ve got your back when it comes to paying your team and keeping the governme
   A yearly summary of employee taxes (PAYE) for tax filing—super simple!  
 - **P10 Tax Report** *[See it](https://github.com/navariltd/navari_csf_ke/wiki/P10A-Tax-Report)*  
   Your monthly tax report for the Kenya Revenue Authority (KRA).
-  - **Employee Salary Register Report** *[See it](https://github.com/navariltd/navari_csf_ke/wiki/Employee-Salary-Register)*
+- **Employee Salary Register Report** *[See it](https://github.com/navariltd/navari_csf_ke/wiki/Employee-Salary-Register)*   
   A simple summary of gross pay for each employee, perfect for high-level oversight.
-- **Salary Register Summary Report** *[See it](https://github.com/navariltd/navari_csf_ke/wiki/Salary-Register-Summary-With-Montly-Comparison)*
+- **Salary Register Summary Report** *[See it](https://github.com/navariltd/navari_csf_ke/wiki/Salary-Register-Summary-With-Montly-Comparison)*   
   A detailed look at how salary slips differ between the current month and the previous month.
-- **NHIF Report**
+- **NHIF Report**   
   Shows what you’re paying to the National Hospital Insurance Fund for health coverage.  
 - **NSSF Report**  
   Keeps track of National Social Security Fund contributions for your team.  
