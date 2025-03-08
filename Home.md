@@ -1,157 +1,155 @@
-# ERPNext Country Specific Functionality for Kenya (CSF_KE)
+# ERPNext Made Simple for Kenya (CSF_KE) 🇰🇪
 
-_*Enhancing ERPNext with Kenya-specific features for tax compliance, payroll, and localized business needs.*_
----
-
-## Overview
-
-This is a custom application designed to extend the capabilities of [ERPNext](https://erpnext.com/) to meet the unique regulatory and operational requirements of businesses in Kenya. Developed by [Navari Limited](https://navari.co.ke), this app provides seamless integration with Kenyan tax systems, localized payroll reporting, and additional tools tailored to streamline business processes.
-
-Key features include:
-- Tax compliance with Kenya Revenue Authority (KRA) regulations.
-- Integration with TIMs (Tax Invoice Management System).
-- Comprehensive payroll reports for statutory deductions.
-- Localized financial and tax reporting.
-
-This README provides an overview of the application, its features, installation instructions, and additional resources to get you started.
+_*Supercharging ERPNext with tools tailored for Kenyan businesses—think taxes, payroll, and more, all made easy!*_
 
 ---
- 
-## Features
 
-### 1. Kenya Payroll Reports
-Designed to ensure compliance with Kenyan payroll regulations, these reports generate the necessary documentation for statutory deductions and employee payments.
+## Welcome to CSF_KE!
 
-- **[P9A Tax Deduction Card Setup](csf_ke/docs/features/P9A_tax_deduction_card_setup.md)**  
-  Explains the process of mapping salary components
-- **[P9A Tax Deduction Card](csf_ke/docs/reports/kenya_p9_tax_report.md) Report**  
-  Summarizes annual Pay As You Earn (PAYE) tax deductions for employees, required for tax filing.
-- **[P10 Tax Report](csf_ke/docs/reports/kenya_p10_tax_report.md)**  
-  Monthly tax return report submitted by employers to KRA.
+Hey there! If you’re running a business in Kenya and using [ERPNext](https://erpnext.com/), this custom app is here to make your life easier. We’ve added features just for Kenya—like payroll reports, tax compliance tools, and handy extras—to help you stay on top of local rules and run your business smoothly.
+
+Here’s what you get:
+- Reports that fit Kenyan tax and payroll laws.
+- Easy ways to connect with Kenya’s tax systems (like TIMs).
+- Tools to tweak prices and keep your profits in check.
+
+This guide will walk you through what CSF_KE does, how to set it up, and how to start using it. Let’s dive in!
+
+---
+
+## What’s Inside?
+
+### 1. Payroll Reports for Kenya
+We’ve got your back when it comes to paying your team and keeping the government happy. These reports make sure you’ve got all the paperwork you need.
+
+- **P9A Tax Deduction Card Setup** *[Learn how](csf_ke/docs/features/P9A_tax_deduction_card_setup.md)*  
+  Set up your payroll so taxes are calculated just right.  
+- **P9A Tax Deduction Card Report** *[See it](csf_ke/docs/reports/kenya_p9_tax_report.md)*  
+  A yearly summary of employee taxes (PAYE) for tax filing—super simple!  
+- **P10 Tax Report** *[See it](csf_ke/docs/reports/kenya_p10_tax_report.md)*  
+  Your monthly tax report for the Kenya Revenue Authority (KRA).  
 - **NSSF Report**  
-  Tracks contributions to the National Social Security Fund (NSSF) for employee social security.
+  Keeps track of National Social Security Fund contributions for your team.  
 - **NHIF Report**  
-  Details contributions to the National Hospital Insurance Fund (NHIF) for health insurance.
+  Shows what you’re paying to the National Hospital Insurance Fund for health coverage.  
 - **HELB Report**  
-  Summarizes deductions for Higher Education Loans Board (HELB) repayments.
+  Tracks deductions for Higher Education Loans Board repayments.  
 - **Bank Payroll Advice Report**  
-  Generates bank-ready instructions for salary disbursements.
+  Creates a file to send salaries straight to the bank—no hassle!  
 - **Payroll Register Report**  
-  Provides a detailed breakdown of payroll transactions for record-keeping and auditing.
+  A detailed list of all payroll details for your records or audits.
 
-### 2. Tax Reports
-Streamlined reporting for sales and purchase taxes to ensure compliance with Kenyan tax laws.
+### 2. Tax Reports Made Easy
+Taxes don’t have to be a headache. These reports help you sort out sales and purchases for KRA.
 
-- **[Sales Tax Report](csf_ke/docs/reports/kenya_sales_tax_report.md)**  
-  Summarizes VAT and other taxes collected from sales transactions.
-- **[Purchase Tax Report](csf_ke/docs/reports/kenya_purchase_tax_report.md)**  
-  Details VAT and taxes paid on purchases for accurate tax reconciliation.
+- **Sales Tax Report** *[Check it out](csf_ke/docs/reports/kenya_sales_tax_report.md)*  
+  Shows VAT and taxes from your sales in one neat summary.  
+- **Purchase Tax Report** *[Check it out](csf_ke/docs/reports/kenya_purchase_tax_report.md)*  
+  Lists VAT and taxes you’ve paid on purchases—perfect for balancing the books.
 
-### 3. Tax Compliance Features
-Custom fields and integrations to meet KRA tax regulations and facilitate seamless reporting.
+### 3. Tax Compliance Tools
+Stay on KRA’s good side with these handy features.
 
 - **Custom ETR Fields in Invoices**  
-  Captures TIMs invoice details in Sales and Purchase Invoices for Electronic Tax Register (ETR) compliance.
-- **TIMs HSCode Integration**  
-  Links items to Harmonized System (HS) codes for accurate tax classification and reporting.  
-  *[Learn more](csf_ke/docs/features/tims_integration.md)*.
-- **[VAT Withholding](csf_ke/docs/doctypes/vat_withholding.md)**  
-  Simplifies importing VAT withholding data from the KRA website into ERPNext for reconciliation.
+  Adds special fields to your invoices for Electronic Tax Register (ETR) compliance.  
+- **TIMs HSCode Integration** *[Learn more](csf_ke/docs/features/tims_integration.md)*  
+  Connects your items to Harmonized System (HS) codes for spot-on tax reporting.  
+- **VAT Withholding** *[Details here](csf_ke/docs/doctypes/vat_withholding.md)*  
+  Pulls VAT withholding data from KRA’s site into ERPNext—less manual work for you!
 
 #### TIMs Parser Integration
-For TIMs integration, we partner with [Cecypo](https://docs.cecypo.tech/s/kb/doc/erpnext-O7U5xeE9DN). Contact them for installation and setup assistance.
+We team up with [Cecypo](https://docs.cecypo.tech/s/kb/doc/erpnext-O7U5xeE9DN) for TIMs integration. Reach out to them for help setting it up!
 
-### 4. Additional Features
-- **[Selling Item Price Margin](csf_ke/docs/doctypes/selling_item_price_margin.md)**  
-  Calculates and tracks profit margins on sales items to aid in pricing and profitability analysis.
+### 4. Extra Goodies
+   - **Selling Item Price Margin** *[Explore it](csf_ke/docs/doctypes/selling_item_price_margin.md)*  
+     - **What it does**: Lets you set prices for items you sell by adding a profit margin—like Kes 5 or 10%—based on what you paid.  
+     - **Why it’s great**: Makes pricing a breeze and shows how much profit you’ll pocket.  
+     - **Custom margins**: Set different margins for different items in the same price list (e.g., 5% for one, 20% for another).  
+     - **Automatic updates**: The system sets or updates your selling prices once you’re done.  
+     - **Item limits**: Add items to a table, but each one can only be in one active margin setup at a time—no double-dipping!  
+     - **When it works**: Prices update when you submit a purchase receipt or invoice (with stock updates on).
 
 ---
 
+## How to Get Started 🛠️
 
-## Installation 🛠️
+Ready to add CSF_KE to your ERPNext? You can set it up yourself or use FrappeCloud. Here’s how:
 
-Follow the instructions below to install CSF_KE on your ERPNext instance. You can choose between self-hosting with Frappe Bench or using FrappeCloud.
+### Before You Begin
+- You’ll need ERPNext (version 13 or higher works best).  
+- For self-hosting, have a terminal ready with `bench` commands and Git installed.
 
-### Prerequisites
-- A working ERPNext instance (v13 or higher recommended).
-- Access to a terminal with `bench` commands enabled (for self-hosting).
-- Git installed on your system.
+### Option 1: Set It Up Yourself (Self-Hosting)
+1. **Get Frappe Bench Ready**  
+   New to this? Follow the [Frappe setup guide](https://frappeframework.com/docs/user/en/installation) to get started.  
 
-### Option 1: Manual Installation (Self-Hosting)
-1. **Set Up Frappe Bench**  
-   If you don’t already have a Frappe Bench instance, follow the [official Frappe installation guide](https://frappeframework.com/docs/user/en/installation) to set it up.
-
-2. **Add the CSF_KE App**  
-   In your Bench directory, run the following command to download the app from GitHub:
+2. **Grab the CSF_KE App**  
+   In your Bench folder, type this into your terminal:  
    ```sh
    bench get-app https://github.com/navariltd/navari_csf_ke.git
    ```
 
-3. **Install the App on Your Site**
-    Replace `<your.site.name.here>` with your ERPNext site name and run:
+3. **Install It on Your Site**
+    Swap `<your.site.name.here>` with your ERPNext site name and run:
     ```sh
     bench --site <your.site.name.here> install-app csf_ke
     ```
 
-4. **Verify Installation**
+4. **Check It Out**
 
-    Restart your Bench instance and log in to ERPNext to confirm that the `CSF_KE` app appears in your app list.
+    Restart your Bench, log into ERPNext, and look for **CSF_KE** in your app list--done!
 
 ---
 
 ### Option 2: FrappeCloud Installation ☁️
 
-1. **Set Up a FrappeCloud Account**
-   Sign up or log in to [FrappeCloud](https://frappecloud.com/).
+1. **Sign Up for FrappeCloud**
+   Head to [FrappeCloud](https://frappecloud.com/) and log in or create an account.
 
 2. Create a Bench and Site
-   Follow the FrappeCloud dashboard instructions to create a new Bench and site.
+   Follow the FrappeCloud dashboard steps to set up a new Bench and site.
 
 3. Add the CSF_KE App
-   - Navigate to the **Apps** tab in your Bench.
-   - Click **Add App**.
-   - Search  **Navari CSF Ke**
-   - Click **Install**.
-   OR
-   - [Frappe Cloud Marketplace](https://frappecloud.com/marketplace/apps/csf_ke)
-   - Click **Install Now**.
+   - Go to the **Apps** tab in your Bench.
+   - Hit **Add App**, search  **Navari CSF Ke**, and click **Install**.
+   - Or visit the [Frappe Cloud Marketplace](https://frappecloud.com/marketplace/apps/csf_ke) and click **Install Now**.
 
-4. Activate the App
-- Once installed in your bench, add the app on your site via the FrappeCloud interface.
+4. Turn it On
+   - Add the app to your site through the FrappeCloud interface—easy peasy!
 
 ---
 
-## Configuration
+## Setting Things Up
 
-After installation, configure the app to suit your business needs:
+Once it’s installed, let’s tweak it for your business:
 
-1. Set Up Tax Rules
-- Define VAT, set up P9A Tax Deduction, and withholding tax settings in ERPNext’s **Accounts** module.
+1. Sort Out Taxes
+   - Set up VAT, P9A tax deductions, and withholding tax in ERPNext’s **Accounts** section.
 
-2. Link TIMs Integration
-- Contact [Cecypo](mailto:support@cecypo.tech) for TIMs Parser setup.
+2. Connect TIMs
+   - Chat with [Cecypo](mailto:support@cecypo.tech) to hook up the TIMs Parser.
 
-### Test Reports
-- Run sample payroll and tax reports to ensure data accuracy.
-- Make some transactions to ensure TIMs Tax fields are setup.
+### Test It Out
+- Run some payroll and tax reports to ensure data accuracy.
+- Try a few transactions to check if TIMs Tax fields are working.
 ---
 
-## Usage Examples
+## How to Use It: Quick Examples
 
-### Generating a P9A Tax Deduction Card
-1. Navigate to the **Kenya** module in ERPNext.
-2. Select **P9A Tax Deduction Card Report** from the Payroll reports.
-3. Choose the **employee** and **year**.
-4. Export the report as a **PDF** for submission to KRA or employee records.
+### Making a P9A Tax Deduction Card Report
+1. Go to the **Kenya** module/workspace in ERPNext.
+2. Pick **P9A Tax Deduction Card Report** from the Payroll reports.
+3. Select an **employee** and **year**.
+4. Download it as a **PDF** for KRA or your files—sorted!.
 
-### Importing Customer's Paid VAT Withholding Data
-1. Log in to the **KRA portal** and download your VAT withholding statement.
-2. In ERPNext, go to the **VAT Withholding** doctype and click **Import**.
-3. Upload the file using the **Data Import** tool and map the fields as prompted.
-4. Save and Submit the imported records and reconcile the **Journal Entries** created.
+### Bringing in VAT Withholding Data
+1. Log into the **KRA portal** and grab your VAT withholding statement.
+2. In ERPNext, go to the **VAT Withholding**, click **Import**.
+3. Upload the file with the **Data Import** tool and map the fields as prompted.
+4. Save, Submit and reconcile the **Journal Entries** it creates.
 
 ### Selling Item Price Margins
-1. Open the **Selling Item Price Margin** doctype.
-2. Set up your preferred **Price List**, **Margin Type**, **Margin Amount** and **Items**
-3. **Save** and **Submit** the newly created document.
-4. The system automatically calculates the **margin percentage** for analysis on Purchase Receipt or Purchase Invoice submission.
+1. Open the **Selling Item Price Margin**.
+2. Choose your **Price List**, **Margin Type** (amount or percentage), **Margin Amount** and list your **Items**
+3. Hit **Save** and **Submit**.
+4. Watch the system figure out your profit margins when you submit a Purchase Receipt or Invoice—nice!
