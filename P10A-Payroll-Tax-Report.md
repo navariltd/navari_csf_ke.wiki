@@ -147,3 +147,5 @@ For more help, visit the [CSF_KE Documentation](https://github.com/navariltd/nav
 - Match PAYE deductions with P9A data for year-end consistency.
 
 ---
+
+⏮️ [P9A Tax Deduction Card Report](https://github.com/navariltd/navari_csf_ke/wiki/P9A-Tax-Deduction-Card-Report) ⏭️ [Employee Salary Register](https://github.com/navariltd/navari_csf_ke/wiki/Employee-Salary-Register)

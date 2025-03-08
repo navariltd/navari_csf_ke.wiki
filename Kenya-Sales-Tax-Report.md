@@ -2,162 +2,150 @@
 
 ## Overview
 
-The **Kenya Sales Tax Report** is a custom report within CSF_KE, tailored for Kenyan businesses to generate **VAT-compliant summaries** for sales transactions. Designed to meet Kenya Revenue Authority (KRA) requirements, this report extracts data from sales invoices, including customer details, taxable amounts, and invoice returns, and provides an automated **CSV export** for seamless tax reporting. It simplifies the process of preparing VAT returns by categorizing taxes, handling returns, and ensuring data accuracy.
+The **Kenya Sales Tax Report** is a custom report designed to help Kenyan businesses create **VAT-compliant summaries** of sales transactions. It pulls data from sales invoices—capturing customer details, taxable amounts, and invoice returns—and offers an automated **CSV export** for seamless submission to the Kenya Revenue Authority (KRA). This report simplifies VAT reporting by organizing taxes, adjusting for returns, and ensuring accuracy, making it a key asset for tax compliance.
 
-Integrated into the [ERPNext Country Specific Functionality for Kenya (CSF_KE)](https://github.com/navariltd/navari_csf_ke) app, this report leverages ERPNext’s accounting and sales modules to automate VAT calculations and reporting, making it an essential tool for compliance with Kenya’s tax regulations.
-
----
-
-## Features
-
-### Filters by Date & Company
-- Fetches only **approved** or **submitted** sales invoices within a user-defined date range.
-- Allows filtering by company, supporting multi-entity businesses in ERPNext.
-
-### Tax Categorization
-- Groups sales invoices by **Item Tax Templates**, such as:
-  - **VAT 16%**: Standard VAT rate for taxable goods and services.
-  - **Exempt**: Items exempt from VAT per KRA guidelines.
-  - **Zero-Rated**: Taxable at 0% (e.g., exports, certain supplies).
-- Ensures accurate tax classification for reporting and auditing.
-
-### Detailed Tax Breakdown
-- Computes the following per invoice:
-  - **Taxable Value**: Total amount subject to VAT before tax application.
-  - **VAT Amounts**: Calculated tax for each invoice based on the applicable rate.
-- Provides a granular view of tax liabilities across all sales transactions.
-
-### Handles Returns
-- Links **return invoices** (e.g., credit notes) to their original sales invoices.
-- Adjusts taxable amounts and VAT calculations to reflect returns, ensuring net figures align with KRA requirements.
-
-### Automated CSV Export
-- Generates structured **CSV files** formatted for direct upload to the KRA iTax VAT Returns form.
-- Simplifies tax submission by providing pre-formatted data compliant with KRA’s VAT return specifications.
+Built into ERPNext, it leverages the accounting and sales modules to streamline VAT calculations and reporting for KRA compliance.
 
 ---
 
-## Prerequisites
+## What It Offers
 
-To use the Kenya Sales Tax Report effectively, ensure the following:
-
-- **ERPNext Instance**: A working ERPNext setup (v13 or higher recommended) on Frappe Cloud or a self-hosted server.
-- **CSF_KE App**: The [ERPNext Country Specific Functionality for Kenya (CSF_KE)](https://github.com/navariltd/navari_csf_ke) app must be installed to enable this report.
-- **Sales Data**: Approved or submitted **Sales Invoices** must exist for the selected company and date range.
-- **Tax Configuration**: 
-  - **Item Tax Templates** must be defined in ERPNext (e.g., "VAT 16%", "Exempt", "Zero Rated").
-  - VAT accounts must be linked to these templates under **Accounts > Tax Accounts**.
-- **User Permissions**: Ensure your role has access to sales and tax reports in ERPNext.
+- **Date & Company Filters**: Targets **approved/submitted** sales invoices for a specific period and company.  
+- **Tax Categories**: Groups invoices by tax types like "VAT 16%", "Exempt", and "Zero Rated".  
+- **Tax Breakdown**: Shows **taxable value** and **VAT amounts** per invoice or customer.  
+- **Return Adjustments**: Links returns (e.g., credit notes) to original sales for accurate net figures.  
+- **CSV Export**: Produces KRA-ready CSV files for easy VAT return uploads.  
 
 ---
 
-## How to Use
+## What You’ll Need
 
-Follow these steps to generate and utilize the Kenya Sales Tax Report in ERPNext.
+- **ERPNext System**: An active ERPNext instance (version 13 or higher recommended), hosted on Frappe Cloud or your server.  
+- **CSF_KE App**: The [CSF_KE](https://github.com/navariltd/navari_csf_ke) app installed.  
+- **Sales Invoices**: Approved/submitted invoices in **Selling > Sales Invoices** for the reporting period.  
+- **Tax Setup**:  
+  - **Item Tax Templates** defined (e.g., "VAT 16%", "Exempt", "Zero Rated") in **Accounts > Item Tax Template**.  
+  - VAT accounts linked in **Accounts > Tax Accounts**.  
+- **Permissions**: Access to the Kenya Sales Tax Report and Sales Invoice data.
 
-### 1. Accessing the Report
-- **Via Kenya Workspace**:  
-  Navigate to the **Kenya Workspace** (available after installing CSF_KE). Locate and click **"Kenya Sales Tax Report"** under the accounting or tax reports section.
-- **Via Awesome Search Bar**:  
-  Type `"Kenya Sales Tax Report"` into the **Awesome Search Bar** at the top of the ERPNext interface and select it from the results.
-- *Tip*: If the report isn’t visible, verify the CSF_KE app is installed and your user has appropriate permissions.
+---
 
-### 2. Filtering
-Configure the report parameters to define the data scope:
-- **Company (Required)**: Select the company for which the report is generated. This ensures data is isolated to the specified entity.
+## How to Use It
+
+Here’s how to generate and submit the report in ERPNext.
+
+### 1. Access the Report
+- **From Kenya Workspace**: Go to **Kenya Workspace** (available with CSF_KE), then find **"Kenya Sales Tax Report"** under accounting or tax reports.  
+- **Using Search**: Type `"Kenya Sales Tax Report"` into the **Awesome Search Bar** and select it.  
+- *Tip*: If it’s not showing, check CSF_KE installation and your permissions.
+
+### 2. Set Your Filters
+- **Company (Required)**: Pick the company you’re reporting for.  
 - **Date Range (Required)**:  
-  - **From Date**: Start date of the period (e.g., "2025-01-01").
-  - **To Date**: End date of the period (e.g., "2025-01-31").  
-  - *Note*: Typically aligns with monthly or quarterly VAT filing periods.
-- **Is Return (Optional)**: Toggle to include or exclude return invoices (e.g., credit notes) in the report.
-- **Tax Template (Optional)**: Filter by a specific tax template (e.g., "VAT 16%") to analyze a subset of transactions.
-- *Best Practice*: Use a monthly range for regular VAT submissions to KRA.
+  - **From Date**: Start of the period (e.g., "2025-01-01").  
+  - **To Date**: End of the period (e.g., "2025-01-31").  
+- **Is Return (Optional)**: Check to focus on return invoices only, or leave unchecked for all sales.  
+- **Tax Template (Optional)**: Filter by a specific tax type (e.g., "VAT 16%").  
+- *Note*: Use a monthly range (e.g., January 1–31) to match KRA’s VAT filing cycle.
 
-### 3. Viewing the Report
-- After applying filters, click **"Generate"** or **"View Report"**.
-- The report displays a **detailed tax summary** in a tabular format, grouped by tax categories (e.g., VAT 16%, Exempt), with columns for:
-  - Supplier details (e.g., name, PIN if applicable).
-  - Taxable value and VAT amount per invoice.
-  - Totals per tax category and overall summary.
+   ![Kenya Sales Tax Report](https://github.com/user-attachments/assets/kenya_sales_tax_report.png)  
+   *Caption: Configuring filters for the report.*
 
-  ![Kenya Sales Tax Report](../images/kenya_sales_tax_report.png)  
-  *Caption: Sample Kenya Sales Tax Report showing tax breakdown by category.*
+### 3. View the Summary
+- **Run It**: Click **"Generate"** or **"View Report"** after filtering.  
+- **What You’ll See**: A table grouped by tax categories (e.g., VAT 16%, Exempt), with:  
+  - Customer details (e.g., name, PIN if available).  
+  - Taxable value per invoice.  
+  - VAT amounts per tax type.  
+  - Returns adjusted against original sales.  
+  - Totals for each category and overall.
 
-### 4. Exporting to CSV
-- Click **"Export CSVs"** to generate a tax-compliant CSV file.
-- The system creates a structured file ready for KRA submission, including all required fields (e.g., invoice number, taxable amount, VAT).
+### 4. Export to CSV
+- **Generate Files**: Click **"Export CSVs"** to create KRA-compliant CSV files.  
+- **Output**: Structured files ready for iTax upload, including all required fields.
 
-  ![Export Kenya Sales Tax Report](../images/kenya_sales_tax_report_export.png)  
-  *Caption: Exporting the report to CSV format.*
+   ![Export Button](https://github.com/user-attachments/assets/kenya_sales_tax_report_export.png)  
+   *Caption: Exporting the report to CSV.*
 
-  ![Generated Files](../images/generated_sales_files.png)  
-  *Caption: Generated CSV files ready for download.*
+   ![Generated Files](https://github.com/user-attachments/assets/generated_sales_files.png)  
+   *Caption: Sample CSV files ready for download.*
 
-### 5. Downloading and Uploading
-- Download the generated CSV file(s) from ERPNext.
-- Log in to the **KRA iTax portal**, navigate to the VAT return section, and download the **VAT3 Return** file as part of your tax submission.
-- Under the relevant sections upload the generated CSV file(s) from ERPNext.
-- *Note*: Verify the file contents before uploading to ensure accuracy.
+### 5. Submit to KRA
+- **Download**: Save the CSV files to your computer.  
+- **Upload**: Log into the **KRA iTax portal**, go to the VAT return section, download the **VAT3 Return** file, and upload the generated CSV(s) under the relevant sections.  
+- *Tip*: Review the file contents before uploading to ensure accuracy.
 
 ---
 
-## Configuration
+## Configuration Tips
 
-### Tax Template Setup
-- Ensure **Item Tax Templates** are correctly configured in ERPNext:
-  - Templates must include the exact phrases: **"VAT 16%"**, **"Exempt"**, or **"Zero Rated"** in their names for proper categorization.
-  - Example: Create a template named "VAT 16%" linked to a 16% tax rate and a VAT account.
-- Navigate to **Accounts > Item Tax Template** to set up or verify these templates.
-- Assign templates to items or invoices in the **Item** or **Sales Invoice** DocTypes.
+- **Set Up Tax Templates**:  
+  - In **Accounts > Item Tax Template**, create templates with names including:  
+    - "VAT 16%" for standard taxable items.  
+    - "Exempt" for non-taxable items.  
+    - "Zero Rated" for 0% tax items (e.g., exports).  
+  - Link each to a VAT account in **Accounts > Chart of Accounts**.  
+- **Link to Invoices**: Assign these templates to items in **Stock > Items**.  
+- **Handle Returns**: Ensure credit notes reference original invoices via the **"Return Against"** field.  
+- **Test Setup**: Run the report for a small date range (e.g., one week) to verify tax categories.
 
-### Additional Settings
-- **VAT Accounts**: Link tax templates to appropriate VAT liability accounts in **Accounts > Chart of Accounts**.
-- **Invoice Status**: Only approved or submitted invoices are included; draft invoices are excluded.
-- **Returns Linking**: Ensure return invoices (credit notes) reference their original sales invoices via the **"Against Sales Invoice"** field.
+---
+
+## Benefits
+
+- ✅ **KRA Compliance**: Delivers VAT summaries formatted for iTax.  
+- ✅ **Clear Breakdown**: Shows tax details by customer and category.  
+- ✅ **Return Accuracy**: Adjusts for returns automatically.  
+- ✅ **Efficiency**: Saves time with pre-formatted CSV exports.  
 
 ---
 
 ## Troubleshooting
 
-- **Report Shows No Data**:  
-  - Verify that approved/submitted **Sales Invoices** exist for the selected company and date range.
-  - Check that tax templates are assigned to invoice items.
-- **Incorrect Tax Amounts**:  
-  - Confirm tax rates in **Item Tax Templates** match KRA standards (e.g., 16% for VAT).
-  - Ensure invoice totals and tax calculations are correct in **Sales Invoices**.
-- **CSV Export Fails**:  
-  - Check ERPNext server logs for errors if the export button doesn’t respond.
-- **Returns Not Reflected**:  
-  - Verify that return invoices are linked to original sales invoices in ERPNext.
+- **No Data in Report?**  
+  - Confirm approved/submitted Sales Invoices exist for the date range and company.  
+  - Check that tax templates are applied to invoice items.  
+- **Tax Categories Missing?**  
+  - Ensure templates include "VAT 16%", "Exempt", or "Zero Rated" in their names.  
+- **CSV Not Generating?**  
+  - Verify server permissions and check ERPNext logs for errors.  
+- **Returns Not Showing?**  
+  - Ensure credit notes are linked to original invoices in ERPNext.  
 
-For additional support, refer to the [CSF_KE Documentation](https://github.com/navariltd/navari_csf_ke/wiki) or raise an issue on [GitHub](https://github.com/navariltd/navari_csf_ke/issues).
+For more help, see the [CSF_KE Documentation](https://github.com/navariltd/navari_csf_ke/wiki) or report issues on [GitHub](https://github.com/navariltd/navari_csf_ke/issues).
 
 ---
 
 ## Best Practices
 
-- **Regular Reporting**: Generate the report monthly or quarterly to align with KRA VAT filing deadlines (typically the 20th of the following month).
-- **Data Validation**: Cross-check taxable values and VAT totals against invoice records before exporting.
-- **Backup**: Store exported CSV files and report screenshots as part of your tax compliance archive.
-- **Audit Readiness**: Maintain consistent tax template naming and invoice documentation for easy audits.
+- **Monthly Routine**: Run the report after each month’s sales close to meet KRA deadlines (typically the 20th of the next month).  
+- **Double-Check**: Compare totals with invoice records before exporting.  
+- **Save Files**: Keep CSV exports and report screenshots for tax records.  
+- **Standardize Naming**: Use consistent tax template names (e.g., "VAT 16% - Goods") for clarity.
 
 ---
 
-## Integration Details
+## How It’s Built
 
-- **Data Sources**: Pulls from:
-  - **Sales Invoices**: Approved/submitted invoices with tax details.
-  - **Item Tax Templates**: Tax rates and categories.
-  - **Credit Notes**: Returns linked to original invoices.
-- **Dependencies**: Requires the CSF_KE app for Kenya-specific VAT logic and ERPNext’s accounting module.
-- **Customization**: Developers can modify the report’s logic or CSV format by editing the Python/JS code in the CSF_KE app (see [GitHub repository](https://github.com/navariltd/navari_csf_ke)).
+- **Data Source**: Extracts from **Sales Invoices** and linked **Credit Notes** in ERPNext’s Selling module.  
+- **Tax Logic**: Groups by **Item Tax Templates** and calculates VAT per KRA rules.  
+- **CSV Output**: Custom export logic in CSF_KE formats data for iTax compatibility.  
+- **Dependencies**: Relies on CSF_KE and ERPNext’s accounting features.
 
 ---
 
 ## Compliance Notes
 
-- The report aligns with KRA’s VAT return requirements under the **Value Added Tax Act**.
-- Ensure all taxable sales (VAT 16%) and exempt/zero-rated transactions are correctly classified to avoid penalties.
-- CSV exports are formatted for direct upload to the **iTax portal**, but manual review is recommended to confirm compliance.
+- **VAT Act**: Aligns with KRA’s requirements under the **Value Added Tax Act**.  
+- **Accuracy**: Correctly classify taxable, exempt, and zero-rated sales to avoid penalties.  
+- **Submission**: CSV files are iTax-ready, but manual review ensures full compliance.
+
+---
+
+## Additional Notes
+
+- **Scope**: Covers sales VAT—combine with purchase tax reports for a complete VAT return.  
+- **Currency**: Uses the company’s default (e.g., "KES") unless specified.  
+- **Customization**: Developers can tweak tax logic or CSV structure in CSF_KE—see the [GitHub repository](https://github.com/navariltd/navari_csf_ke).  
 
 ---

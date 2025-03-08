@@ -153,3 +153,5 @@ For more help, see the [Frappe HR documentation](https://frappehr.com/docs) or c
 - **Train Your Team**: Guide your HR staff on maintaining these settings.  
 
 ---
+
+⏮️ [Home](https://github.com/navariltd/navari_csf_ke/wiki/) ⏭️ [P9A Tax Deduction Card Report](https://github.com/navariltd/navari_csf_ke/wiki/P9A-Tax-Deduction-Card-Report)

@@ -153,3 +153,7 @@ Once it’s installed, let’s tweak it for your business:
 2. Choose your **Price List**, **Margin Type** (amount or percentage), **Margin Amount** and list your **Items**
 3. Hit **Save** and **Submit**.
 4. Watch the system figure out your profit margins when you submit a Purchase Receipt or Invoice—nice!
+
+---
+
+⏭️ [P9A Tax Deduction Card Setup](https://github.com/navariltd/navari_csf_ke/wiki/P9A-Tax-Deduction-Card-Setup)
