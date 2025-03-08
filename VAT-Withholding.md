@@ -156,4 +156,4 @@ For more help, check the [CSF_KE Documentation](https://github.com/navariltd/nav
 
 ---
 
-⏮️ [TIMs Integration Support](https://github.com/navariltd/navari_csf_ke/wiki/TIMs-Integration-Support)
+⏮️ [TIMs Integration Support](https://github.com/navariltd/navari_csf_ke/wiki/TIMs-Integration-Support) ⏭️ [Home](https://github.com/navariltd/navari_csf_ke/wiki/)
